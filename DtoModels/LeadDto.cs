@@ -1,0 +1,9 @@
+namespace SmartCRM.Api.DtoModels
+{
+    public class LeadDto
+    {
+        public string Name { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+        public string Phone { get; set; } = string.Empty;
+    }
+}
